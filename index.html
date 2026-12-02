@@ -33,13 +33,21 @@ header.top nav a.cta{background:var(--accent);color:var(--accent-ink);font-weigh
 @keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-9px) rotate(2deg)}}
 section{padding:36px 0}section>.wrap>h2,section>h2{font-size:clamp(1.55rem,3.4vw,2.1rem);margin-bottom:8px}section .intro{color:var(--muted);margin:0 0 22px;max-width:40em;font-size:1.05rem}
 .band{background:var(--sky-soft);border-radius:28px;margin:0 -8px;padding:32px 28px}
-.pic{width:64px;height:64px;flex:none}.pic.lg{width:84px;height:84px}
+.pic{width:64px;height:64px;flex:none}.pic.sm{width:46px;height:46px}.pic.lg{width:84px;height:84px}
 .tiles{display:grid;gap:16px;grid-template-columns:repeat(3,1fr)}
 .tile{display:flex;gap:16px;align-items:center;background:var(--surface);border:2px solid var(--line);border-radius:20px;padding:16px}.tile b{display:block;font-size:1.05rem;line-height:1.3}.tile span{color:var(--muted);font-size:.93rem}
 .steps{display:grid;gap:16px;grid-template-columns:repeat(3,1fr);list-style:none;margin:0;padding:0;counter-reset:s}
 .steps li{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:22px 20px;counter-increment:s}
 .steps li::after{content:counter(s);position:absolute;right:16px;top:14px;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:700}
 .steps h3{font-size:1.15rem;margin:10px 0 4px}.steps p{margin:0;color:var(--muted)}
+.t-sky,.t-white,.t-sun{background:var(--t);box-shadow:0 0 0 100vmax var(--t);clip-path:inset(0 -100vmax)}
+.t-sky{--t:var(--sky-soft)}.t-white{--t:var(--surface)}.t-sun{--t:var(--sun-soft)}
+.pic.xl{width:104px;height:104px}
+.steps{gap:30px}.steps li{text-align:center;padding:26px 18px 22px;border-radius:24px;display:flex;flex-direction:column;align-items:center}
+.steps li::after{right:auto;left:14px;top:12px}
+.steps li:not(:last-child)::before{content:"\2192";position:absolute;right:-28px;top:50%;transform:translateY(-50%);width:26px;height:26px;display:grid;place-items:center;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:.95rem;z-index:1}
+.steps h3{font-size:1.15rem;margin:12px 0 4px}.steps p{font-size:1rem}
+@media(max-width:820px){.steps{gap:34px}.steps li:not(:last-child)::before{content:"\2193";right:auto;left:50%;top:auto;bottom:-31px;transform:translateX(-50%)}}
 .shots{display:grid;gap:22px;grid-template-columns:1.1fr .9fr;align-items:start}
 .win{border:1px solid var(--line);border-radius:18px;background:var(--surface);overflow:hidden;box-shadow:0 14px 30px rgba(28,37,64,.12)}
 .win .bar{display:flex;gap:6px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line);background:var(--bg);font-size:.8rem;color:var(--muted)}.win .bar i{width:10px;height:10px;border-radius:50%;background:var(--line);display:block}
@@ -53,7 +61,10 @@ section{padding:36px 0}section>.wrap>h2,section>h2{font-size:clamp(1.55rem,3.4vw
 .kid .main{padding:14px;display:flex;flex-direction:column;gap:12px}.kid .row{display:flex;gap:10px;align-items:flex-start}.kid .row h4{margin:0;font:700 1.05rem "Space Grotesk",system-ui,sans-serif}.kid .row p{margin:2px 0 0;font-size:.88rem}
 .bubble{align-self:flex-end;background:var(--kid-soft);border-radius:16px;padding:8px 12px;font-size:.88rem;max-width:90%}.hint{font-size:.72rem;color:var(--muted);text-align:center;margin:0}
 .composer{margin-top:auto;display:flex;gap:8px;align-items:center;background:var(--surface);border:1px solid var(--kid-line);border-radius:24px;padding:6px 6px 6px 14px;font-size:.85rem;color:var(--muted)}.composer b{margin-left:auto;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--accent-ink)}.composer svg{width:16px;height:16px}
-.grid3{display:grid;gap:16px;grid-template-columns:repeat(3,1fr)}.grid2{display:grid;gap:16px;grid-template-columns:repeat(2,1fr)}
+.facts{list-style:none;margin:6px 0 10px;padding:14px 18px;display:grid;grid-template-columns:repeat(5,1fr);gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:22px}
+.facts li{display:flex;gap:10px;align-items:center;min-width:0}.facts .sm{width:46px;height:46px}.facts b{display:block;font:700 1.12rem "Space Grotesk",system-ui,sans-serif;line-height:1.15}.facts span{display:block;color:var(--muted);font-size:.85rem;line-height:1.25}
+@media(max-width:820px){.facts{grid-template-columns:repeat(2,1fr)}}@media(max-width:480px){.grid4{grid-template-columns:1fr}}
+.grid4{display:grid;gap:16px;grid-template-columns:repeat(4,1fr)}.grid3{display:grid;gap:16px;grid-template-columns:repeat(3,1fr)}.grid2{display:grid;gap:16px;grid-template-columns:repeat(2,1fr)}
 .feat{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:18px}.feat .pic{margin-bottom:6px}.feat h3{font-size:1.08rem;margin-bottom:4px}.feat p{margin:0;color:var(--muted);font-size:.95rem}
 .story .text{columns:2;column-gap:44px}.story .text p{margin:0 0 14px;break-inside:avoid}
 .story .pull{font-weight:700;font-style:italic;break-inside:avoid}
@@ -73,7 +84,7 @@ section{padding:36px 0}section>.wrap>h2,section>h2{font-size:clamp(1.55rem,3.4vw
 .os{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px}.os h3{font-size:1.05rem;margin-bottom:6px}
 details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:8px 0}summary{font-weight:600;cursor:pointer}details p{margin:8px 0 2px;color:var(--muted)}
 footer{border-top:1px solid var(--line);margin-top:28px;padding:22px 0 44px;display:flex;gap:18px;flex-wrap:wrap;align-items:center;color:var(--muted);font-size:.9rem}footer .name{display:flex;gap:8px;align-items:center;color:var(--ink);font-weight:700}
-@media(max-width:820px){.hero,.shots,.dl,.books{grid-template-columns:1fr}.story .text{columns:1}.tiles,.steps,.grid3,.grid2,.flow{grid-template-columns:1fr}.band{border-radius:20px;padding:22px 16px}.lanes{grid-template-columns:1fr}header.top nav{margin-left:0}.art{max-width:360px}.kid{grid-template-columns:1fr}.kid .side{display:none}}
+@media(max-width:820px){.hero,.shots,.dl,.books{grid-template-columns:1fr}.grid4{grid-template-columns:repeat(2,1fr)}.story .text{columns:1}.tiles,.steps,.grid3,.grid2,.flow{grid-template-columns:1fr}.band{border-radius:20px;padding:22px 16px}.lanes{grid-template-columns:1fr}header.top nav{margin-left:0}.art{max-width:360px}.kid{grid-template-columns:1fr}.kid .side{display:none}}
 </style>
 </head>
 <body>
@@ -116,7 +127,6 @@ footer{border-top:1px solid var(--line);margin-top:28px;padding:22px 0 44px;disp
 <p class="lead">AI can help children learn, explore and create. But not everything needs AI, and not every child is ready for it. ThinkFirst helps families decide when, why and how children use AI, and sets boundaries that put their own thinking
 first.</p>
 <a class="btn" href="#download"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg>Download the beta</a><a class="btn ghost" href="#how">See how it works</a>
-<p class="muted"><small>For children aged 6 to 18. Mac and Windows.</small></p>
 </div>
 <div class="art" aria-hidden="true">
 <svg class="bg" viewBox="0 0 470 430" focusable="false"><path d="M60 215C40 120 110 40 230 36s200 60 205 165-60 190-190 192S78 310 60 215z" fill="var(--blob-sky)"/><path d="M300 40c60-20 130 20 128 90-1 50-55 80-100 62S250 70 300 40z" fill="var(--blob-sun)" opacity=".85"/><path d="M20 330c10-50 70-70 110-40s30 90-20 105S10 380 20 330z" fill="var(--blob-coral)" opacity=".9"/></svg>
@@ -128,6 +138,14 @@ first.</p>
 </div>
 </div>
 
+<ul class="facts" aria-label="At a glance">
+<li><svg class="pic sm" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M10 30c-1-13 9-22 22-21s23 9 22 23-9 22-23 21S11 44 10 30z" fill="var(--blob-sun)"/><use href="#d-pencil"/></svg><div><b>10 min</b><span>to set up</span></div></li>
+<li><svg class="pic sm" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M8 34c0-14 8-25 23-25s25 10 24 24-10 22-24 22S8 47 8 34z" fill="var(--blob-sky)"/><use href="#d-signpost"/></svg><div><b>3</b><span>situations to start</span></div></li>
+<li><svg class="pic sm" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M11 26c3-11 14-17 26-15s19 12 17 25-12 19-25 18S8 38 11 26z" fill="var(--blob-green)"/><use href="#d-people"/></svg><div><b>9&ndash;18</b><span>ages for the chat</span></div></li>
+<li><svg class="pic sm" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M10 30c-1-13 9-22 22-21s23 9 22 23-9 22-23 21S11 44 10 30z" fill="var(--blob-coral)"/><use href="#d-spark"/></svg><div><b>Free</b><span>beta, for now</span></div></li>
+<li><svg class="pic sm" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M8 34c0-14 8-25 23-25s25 10 24 24-10 22-24 22S8 47 8 34z" fill="var(--blob-sky)"/><g class="L"><rect x="14" y="17" width="36" height="25" rx="3" fill="var(--surface)"/><path d="M8 49h48"/></g></svg><div><b>Mac &amp; PC</b><span>Windows too</span></div></li>
+</ul>
+
 <section>
 <h2>AI doesn't need to be part of everything.</h2>
 <p class="intro">AI may be helpful in some situations, but children also need space to think, try, make mistakes and figure things out on their own. ThinkFirst helps you decide where AI belongs, where it doesn't, and what your child should be able to do independently.</p>
@@ -138,19 +156,17 @@ first.</p>
 </div>
 </section>
 
-<section id="how">
-<div class="band">
+<section id="how" class="t-sky">
 <h2>Set the boundaries together.</h2>
-<p class="intro">About ten minutes to set up. You do it with your child, so the rules are theirs too.</p>
+<p class="intro">You do it with your child, so the rules are theirs too.</p>
 <ol class="steps">
-<li><svg class="pic lg" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M8 34c0-14 8-25 23-25s25 10 24 24-10 22-24 22S8 47 8 34z" fill="var(--blob-sky)"/><use href="#d-signpost"/></svg><h3>Choose a situation</h3><p>Start with homework, creative projects or exploring something they're curious about.</p></li>
-<li><svg class="pic lg" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M10 30c-1-13 9-22 22-21s23 9 22 23-9 22-23 21S11 44 10 30z" fill="var(--blob-sun)"/><use href="#d-people"/></svg><h3>Decide what AI can and cannot do</h3><p>Choose what your child can do independently, when they need your permission, and when they should stop and talk to you. Make the rules together, in words you both understand.</p></li>
-<li><svg class="pic lg" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M11 26c3-11 14-17 26-15s19 12 17 25-12 19-25 18S8 38 11 26z" fill="var(--blob-green)"/><use href="#d-shield"/></svg><h3>Let them explore within those boundaries</h3><p>Your child can use ThinkFirst's chat to explore ideas, ask questions and learn. The app checks their requests against the family rules, rather than leaving the boundaries to the AI alone.</p></li>
+<li><svg class="pic xl" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M8 34c0-14 8-25 23-25s25 10 24 24-10 22-24 22S8 47 8 34z" fill="var(--blob-sky)"/><use href="#d-signpost"/></svg><h3>Choose a situation</h3><p>Start with homework, creative work or curiosity.</p></li>
+<li><svg class="pic xl" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M10 30c-1-13 9-22 22-21s23 9 22 23-9 22-23 21S11 44 10 30z" fill="var(--blob-sun)"/><use href="#d-people"/></svg><h3>Decide what AI can and can&rsquo;t do</h3><p>What&rsquo;s OK, what needs a yes, and when to stop.</p></li>
+<li><svg class="pic xl" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M11 26c3-11 14-17 26-15s19 12 17 25-12 19-25 18S8 38 11 26z" fill="var(--blob-green)"/><use href="#d-shield"/></svg><h3>Let them explore</h3><p>Your child chats inside the boundaries you set.</p></li>
 </ol>
-</div>
 </section>
 
-<section>
+<section class="t-white">
 <h2>AI that helps them think, not think for them.</h2>
 <p class="intro">ThinkFirst encourages children to start with their own ideas, ask questions, explore and work things out. Instead of simply giving answers, it helps them reason, learn and discover.</p>
 <div class="shots">
@@ -182,16 +198,13 @@ first.</p>
 <p class="muted"><small>Screens are simplified examples. The words in the chat are an illustration, not a real reply.</small></p>
 </section>
 
-<section>
+<section class="t-sun">
 <h2>Designed around childhood, not just technology.</h2>
-<div class="grid3">
-<div class="feat"><svg class="pic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M10 30c-1-13 9-22 22-21s23 9 22 23-9 22-23 21S11 44 10 30z" fill="var(--blob-sky)"/><use href="#d-book"/></svg><h3>Guidance by age</h3><p>AI needs to play a different role at different stages of childhood. ThinkFirst offers age-based guidance to help parents
-make informed decisions, even before their child is ready to use AI.</p></div>
-<div class="feat"><svg class="pic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M8 34c0-14 8-25 23-25s25 10 24 24-10 22-24 22S8 47 8 34z" fill="var(--blob-sun)"/><use href="#d-lock"/></svg><h3>You decide the boundaries</h3><p>You set the rules. Changing a boundary to allow more AI use requires your PIN.</p></div>
-<div class="feat"><svg class="pic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M11 26c3-11 14-17 26-15s19 12 17 25-12 19-25 18S8 38 11 26z" fill="var(--blob-coral)"/><use href="#d-heart"/></svg><h3>No scores, no labels</h3><p>ThinkFirst doesn't rate or judge your child. If a conversation raises a concern, it gives you context to decide whether you need to talk.</p></div>
-<div class="feat"><svg class="pic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M10 30c-1-13 9-22 22-21s23 9 22 23-9 22-23 21S11 44 10 30z" fill="var(--blob-green)"/><use href="#d-eye"/></svg><h3>Chats stay private</h3><p>Chats aren't saved by default. If you choose to turn saving on, your child knows you can read them.</p></div>
-<div class="feat"><svg class="pic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M8 34c0-14 8-25 23-25s25 10 24 24-10 22-24 22S8 47 8 34z" fill="var(--blob-sky)"/><use href="#d-hand"/></svg><h3>Help when you need it</h3><p>When something worries your child, they can find guidance on what to do and how to talk to you about it.</p></div>
-<div class="feat"><svg class="pic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M11 26c3-11 14-17 26-15s19 12 17 25-12 19-25 18S8 38 11 26z" fill="var(--blob-sun)"/><use href="#d-speech"/></svg><h3>Plain language</h3><p>Short, calm wording, in English for now.</p></div>
+<div class="grid4">
+<div class="feat"><svg class="pic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M10 30c-1-13 9-22 22-21s23 9 22 23-9 22-23 21S11 44 10 30z" fill="var(--blob-sky)"/><use href="#d-book"/></svg><h3>Guidance by age</h3><p>Different roles for AI at each stage.</p></div>
+<div class="feat"><svg class="pic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M8 34c0-14 8-25 23-25s25 10 24 24-10 22-24 22S8 47 8 34z" fill="var(--blob-sun)"/><use href="#d-lock"/></svg><h3>You decide the boundaries</h3><p>More AI use always needs your PIN.</p></div>
+<div class="feat"><svg class="pic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M11 26c3-11 14-17 26-15s19 12 17 25-12 19-25 18S8 38 11 26z" fill="var(--blob-coral)"/><use href="#d-heart"/></svg><h3>No scores, no labels</h3><p>ThinkFirst never rates or judges your child.</p></div>
+<div class="feat"><svg class="pic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M10 30c-1-13 9-22 22-21s23 9 22 23-9 22-23 21S11 44 10 30z" fill="var(--blob-green)"/><use href="#d-eye"/></svg><h3>Chats stay private</h3><p>Saved only if you turn it on.</p></div>
 </div>
 </section>
 
@@ -209,7 +222,7 @@ make informed decisions, even before their child is ready to use AI.</p></div>
 </div>
 </section>
 
-<section id="independent">
+<section id="independent" class="t-sky">
 <h2>What independent thinking looks like</h2>
 <p class="intro">Written &amp; Designed by a 10-Year-Old Using ThinkFirst Principles.</p>
 <div class="books">
@@ -224,7 +237,7 @@ make informed decisions, even before their child is ready to use AI.</p></div>
 </div>
 </section>
 
-<section id="privacy">
+<section id="privacy" class="t-white">
 <h2>Your family&rsquo;s data stays in your control</h2>
 <div class="flow">
 <div class="a"><svg class="pic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M10 30c-1-13 9-22 22-21s23 9 22 23-9 22-23 21S11 44 10 30z" fill="var(--blob-sky)"/><use href="#d-lock"/></svg><h3>On your computer</h3><p>Your child&rsquo;s name, the rules, notes and pauses. We never receive them.</p></div>
@@ -263,7 +276,7 @@ make informed decisions, even before their child is ready to use AI.</p></div>
 </div>
 </section>
 
-<section id="faq">
+<section id="faq" class="t-white">
 <h2>Frequently asked questions</h2>
 <details><summary>Does ThinkFirst make AI safe for children?</summary><p>No app can guarantee that AI is safe. ThinkFirst helps your family set boundaries and applies them within its own chat. It is one part of how you guide your child, not a replacement for your judgement or conversations with them.</p></details>
 <details><summary>Does it cost anything?</summary><p>ThinkFirst is free. AI chat uses your own Codex allowance, which is part of your eligible ChatGPT plan.</p></details>
