@@ -48,22 +48,15 @@ section{padding:36px 0}section>.wrap>h2,section>h2{font-size:clamp(1.55rem,3.4vw
 
 .steps h3{font-size:1.15rem;margin:12px 0 4px}.steps p{font-size:1rem}
 
-.shots{display:grid;gap:22px;grid-template-columns:1.1fr .9fr;align-items:start}
-.win{border:1px solid var(--line);border-radius:18px;background:var(--surface);overflow:hidden;box-shadow:0 14px 30px rgba(28,37,64,.12)}
-.win .bar{display:flex;gap:6px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line);background:var(--bg);font-size:.8rem;color:var(--muted)}.win .bar i{width:10px;height:10px;border-radius:50%;background:var(--line);display:block}
-.win .body{padding:16px}
-.lanes{display:grid;gap:10px;grid-template-columns:repeat(3,1fr)}
-.lane{border-radius:14px;padding:12px;font-size:.85rem;border:1px solid}.lane h4{margin:0 0 6px;font:700 .85rem "Space Grotesk",system-ui,sans-serif}.lane ul{margin:0;padding-left:16px}.lane li{margin-bottom:4px}
-.lane.ok{background:var(--ok-soft);border-color:var(--ok);color:var(--ink)}.lane.ok h4{color:var(--ok)}.lane.ask{background:var(--warn-soft);border-color:var(--warn)}.lane.ask h4{color:var(--warn)}.lane.stop{background:var(--stop-soft);border-color:var(--stop)}.lane.stop h4{color:var(--stop)}
-.mini{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px;font-size:.82rem;color:var(--muted)}.mini span{display:inline-flex;gap:6px;align-items:center;background:var(--accent-soft);color:var(--ink);border-radius:999px;padding:4px 10px}
-.kid{background:var(--kid-bg);display:grid;grid-template-columns:96px 1fr;min-height:330px}.kid .side{background:var(--surface);border-right:1px solid var(--kid-line);padding:10px 8px;font-size:.72rem;display:grid;align-content:start;gap:6px}
-.kid .side .nc{display:flex;gap:4px;align-items:center;padding:4px 6px;border-radius:8px;background:var(--bg)}.kid .side .nc svg{width:12px;height:12px}.kid .side p{margin:6px 0 0;color:var(--muted)}.kid .side .r{padding:3px 6px;border-radius:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.kid .side .lock{margin-top:auto;display:flex;gap:4px;align-items:center;border:1px solid var(--kid-line);border-radius:8px;padding:4px 6px}.kid .side .lock svg{width:12px;height:12px}
-.kid .main{padding:14px;display:flex;flex-direction:column;gap:12px}.kid .row{display:flex;gap:10px;align-items:flex-start}.kid .row h4{margin:0;font:700 1.05rem "Space Grotesk",system-ui,sans-serif}.kid .row p{margin:2px 0 0;font-size:.88rem}
-.bubble{align-self:flex-end;background:var(--kid-soft);border-radius:16px;padding:8px 12px;font-size:.88rem;max-width:90%}.hint{font-size:.72rem;color:var(--muted);text-align:center;margin:0}
-.composer{margin-top:auto;display:flex;gap:8px;align-items:center;background:var(--surface);border:1px solid var(--kid-line);border-radius:24px;padding:6px 6px 6px 14px;font-size:.85rem;color:var(--muted)}.composer b{margin-left:auto;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--accent-ink)}.composer svg{width:16px;height:16px}
 .facts{list-style:none;margin:6px 0 10px;padding:14px 18px;display:grid;grid-template-columns:repeat(5,1fr);gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:22px}
 .facts li{display:flex;gap:10px;align-items:center;min-width:0}.facts .sm{width:46px;height:46px}.facts b{display:block;font:700 1.12rem "Space Grotesk",system-ui,sans-serif;line-height:1.15}.facts span{display:block;color:var(--muted);font-size:.85rem;line-height:1.25}
 @media(max-width:820px){.facts{grid-template-columns:repeat(2,1fr)}}@media(max-width:480px){.grid4{grid-template-columns:1fr}}
+.shotgrid{display:grid;gap:26px;grid-template-columns:repeat(2,1fr);margin-top:8px}
+.shot{margin:0}.shot a{display:block;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 14px 30px rgba(28,37,64,.14);background:var(--surface);transition:transform .15s,box-shadow .15s}
+.shot a:hover{transform:translateY(-3px);box-shadow:0 18px 36px rgba(28,37,64,.2)}
+.shot img{display:block;width:100%;height:auto}
+.shot figcaption{margin-top:12px}.shot figcaption b{display:block;font:700 1.05rem "Space Grotesk",system-ui,sans-serif;line-height:1.25}.shot figcaption span{color:var(--muted);font-size:.95rem}
+@media(max-width:820px){.shotgrid{grid-template-columns:1fr}}
 .grid4{display:grid;gap:16px;grid-template-columns:repeat(4,1fr)}.grid3{display:grid;gap:16px;grid-template-columns:repeat(3,1fr)}.grid2{display:grid;gap:16px;grid-template-columns:repeat(2,1fr)}
 .feat{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:18px}.feat .pic{margin-bottom:6px}.feat h3{font-size:1.08rem;margin-bottom:4px}.feat p{margin:0;color:var(--muted);font-size:.95rem}
 
@@ -95,7 +88,7 @@ section{padding:36px 0}section>.wrap>h2,section>h2{font-size:clamp(1.55rem,3.4vw
 .os{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px}.os h3{font-size:1.05rem;margin-bottom:6px}
 details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:8px 0}summary{font-weight:600;cursor:pointer}details p{margin:8px 0 2px;color:var(--muted)}
 footer{border-top:1px solid var(--line);margin-top:28px;padding:22px 0 44px;display:flex;gap:18px;flex-wrap:wrap;align-items:center;color:var(--muted);font-size:.9rem}footer .name{display:flex;gap:8px;align-items:center;color:var(--ink);font-weight:700}
-@media(max-width:820px){.hero,.shots,.dl,.books{grid-template-columns:1fr}.grid4{grid-template-columns:repeat(2,1fr)}.tiles,.steps,.grid3,.grid2,.flow{grid-template-columns:1fr}.band{border-radius:20px;padding:22px 16px}.lanes{grid-template-columns:1fr}header.top nav{margin-left:0}.art{max-width:360px}.kid{grid-template-columns:1fr}.kid .side{display:none}}
+@media(max-width:820px){.hero,.dl{grid-template-columns:1fr}.grid4{grid-template-columns:repeat(2,1fr)}.tiles,.steps,.grid3,.grid2,.flow{grid-template-columns:1fr}.band{border-radius:20px;padding:22px 16px}.lanes{grid-template-columns:1fr}header.top nav{margin-left:0}.art{max-width:360px}.kid{grid-template-columns:1fr}.kid .side{display:none}}
 </style>
 </head>
 <body><div class="wrap">
