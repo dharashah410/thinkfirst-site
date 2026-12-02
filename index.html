@@ -68,22 +68,22 @@ section{padding:36px 0}section>.wrap>h2,section>h2{font-size:clamp(1.55rem,3.4vw
 .feat{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:18px}.feat .pic{margin-bottom:6px}.feat h3{font-size:1.08rem;margin-bottom:4px}.feat p{margin:0;color:var(--muted);font-size:.95rem}
 
 
-.storywrap{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:start}
-.tell p{margin:0 0 14px;max-width:34em}.tell .pull{font-weight:700;font-style:italic}
-.tell details.more{background:none;border:0;padding:0;margin:4px 0 0}.tell details.more summary{display:inline-flex;align-items:center;gap:8px;color:var(--accent);font-weight:600;cursor:pointer;list-style:none}
-.tell details.more summary::-webkit-details-marker{display:none}.tell details.more summary::after{content:"\25B8";transition:transform .15s}.tell details.more[open] summary::after{transform:rotate(90deg)}
-.tell .l{display:none}.tell details.more[open] .l{display:inline}.tell details.more[open] .m{display:none}
-.tell .rest{margin-top:14px}.tell .rest p{color:var(--ink)}
-.shelf h3{font-size:1.2rem;line-height:1.25}.shelf>p{margin:4px 0 14px}
-.shelf .books{max-width:none;gap:14px;grid-template-columns:repeat(2,1fr)}.shelf .book{padding:12px}.shelf .book .cover{padding:8px}.shelf .book img{max-height:230px}.shelf .book b{font-size:.98rem}
-@media(max-width:820px){.storywrap{grid-template-columns:1fr}}
-.books{display:grid;gap:22px;grid-template-columns:repeat(2,1fr);max-width:760px}
-.book{display:flex;flex-direction:column;background:var(--surface);border:2px solid var(--line);border-radius:22px;padding:16px;text-decoration:none;color:var(--ink);transition:transform .15s,border-color .15s,box-shadow .15s}
-.book:hover{border-color:var(--accent);transform:translateY(-3px);box-shadow:0 14px 28px rgba(28,37,64,.14)}
-.book .cover{display:grid;place-items:center;background:var(--sky-soft);border-radius:14px;padding:12px;margin-bottom:12px}
-.book img{display:block;max-width:100%;height:auto;max-height:340px;width:auto;border-radius:6px;box-shadow:0 8px 18px rgba(28,37,64,.25)}
-.book b{font:700 1.05rem "Space Grotesk",system-ui,sans-serif;line-height:1.25}.book span{color:var(--muted);font-size:.92rem;margin-top:4px}
-.book .go{margin-top:12px;color:var(--accent);font-weight:600;font-size:.95rem}
+#story{padding:56px 0}
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:24px 0 30px}
+.proj{display:flex;gap:18px;align-items:flex-start;background:var(--surface);border:2px solid var(--line);border-radius:22px;padding:18px;text-decoration:none;color:var(--ink);transition:transform .15s,border-color .15s,box-shadow .15s}
+.proj:hover{border-color:var(--accent);transform:translateY(-3px);box-shadow:0 14px 28px rgba(28,37,64,.14)}
+.proj img{flex:none;width:128px;height:auto;border-radius:6px;box-shadow:0 8px 18px rgba(28,37,64,.25)}
+.proj b{display:block;font:700 1.15rem "Space Grotesk",system-ui,sans-serif;line-height:1.25}
+.proj p{margin:8px 0 12px;color:var(--muted);font-size:1rem;line-height:1.65}
+.proj .go{color:var(--accent);font-weight:600;font-size:.95rem}
+#story .caption{font-size:.85rem;font-style:italic;color:var(--muted);margin:-14px 0 22px}
+#story .pull{font-weight:700;font-style:italic;font-size:1.12rem;line-height:1.65;max-width:46em;margin:0 0 24px}
+#story details.more{background:none;border:0;padding:0;margin:0}
+#story details.more summary{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border:1.5px solid var(--accent);border-radius:999px;background:var(--surface);color:var(--accent);font-weight:600;cursor:pointer;list-style:none}
+#story details.more summary::-webkit-details-marker{display:none}#story details.more summary::after{content:"\25B8";transition:transform .15s}#story details.more[open] summary::after{transform:rotate(90deg)}
+#story .l{display:none}#story details.more[open] .l{display:inline}#story details.more[open] .m{display:none}
+#story .rest{margin-top:22px;max-width:44em}#story .rest p{margin:0 0 16px;font-size:1.05rem;line-height:1.75}
+@media(max-width:820px){#story{padding:40px 0}.projects{grid-template-columns:1fr}.proj img{width:96px}}
 .flow{display:grid;gap:14px;grid-template-columns:repeat(3,1fr)}.flow>div{border-radius:22px;padding:20px;border:2px solid var(--line);background:var(--surface)}
 .flow .a{background:var(--accent-soft)}.flow .b{background:var(--sun-soft)}.flow .c{background:var(--ok-soft)}.flow h3{font-size:1.1rem;margin:8px 0 4px}.flow p{margin:0;color:var(--ink);opacity:.85}
 .dl{display:grid;gap:22px;grid-template-columns:auto 1fr;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:24px}
@@ -217,30 +217,17 @@ footer{border-top:1px solid var(--line);margin-top:28px;padding:22px 0 44px;disp
 </section>
 
 <section id="story" class="t-sky">
-<div class="storywrap">
-<div class="tell">
 <h2>How this started</h2>
-<p>ThinkFirst grew out of two projects I did with my daughter when she was 9 and 10. But what mattered most wasn&rsquo;t what she made. It was what she learned by making it.</p>
+<p class="intro" style="margin-bottom:6px">ThinkFirst grew out of two projects I did with my daughter when she was 9 and 10. Both projects became books.</p>
+<div class="projects">
+<a class="proj" href="https://www.amazon.in/Computational-Thinking-Pre-Teens-9-year-olds-thinking-ebook/dp/B0GX2XH9V2/" target="_blank" rel="noopener noreferrer"><img src="covers/computational-thinking.jpg" width="309" height="500" loading="lazy" alt="Book cover: Computational Thinking for Pre-Teens, eleven short stories on growing up and thinking clearly"><div><b>Computational thinking</b><p>She wanted to build a Sherlock Holmes mystery game, so we worked through its rules, clues and logic first. AI helped with the building, but the thinking was hers.</p><span class="go">View on Amazon.in &rarr;</span></div></a>
+<a class="proj" href="https://www.amazon.in/Scientific-Thinking-Pre-Teens-Habits-10-Year-Old-ebook/dp/B0HHVYTS6R/" target="_blank" rel="noopener noreferrer"><img src="covers/scientific-thinking.jpg" width="402" height="500" loading="lazy" alt="Book cover: Scientific Thinking for Pre-Teens, can Yami find out who The Gatekeeper actually is?"><div><b>Scientific thinking</b><p>She did everything herself: observing, asking, testing and recording in a paper journal. AI came in only later, for illustrations.</p><span class="go">View on Amazon.in &rarr;</span></div></a>
+</div>
+<p class="caption">Written &amp; Designed by a 10-Year-Old Using ThinkFirst Principles.</p>
 <p class="pull">I wanted AI to expand what she could do, without taking away the chance to discover what she could do herself. You shouldn&rsquo;t have to choose between banning AI completely or letting it do your child&rsquo;s thinking for them. That&rsquo;s why I built ThinkFirst.</p>
 <details class="more"><summary><span class="m">Read the full story</span><span class="l">Show less</span></summary>
-<div class="rest"><p>During a computational thinking project, she was eager to build a Sherlock Holmes mystery game. But first, she needed to learn how to design the game: its rules, clues and logic. So we put the big idea on hold and worked through the building blocks.</p><p>By the time she returned to it, she could bring her own idea to life. AI helped with the building, but the thinking was hers.</p><p>For our scientific thinking project, she did everything herself: observing, asking questions, testing ideas and recording what she discovered in a paper journal. AI came in only later, for illustrations.</p><p>Both projects became books.</p></div>
+<div class="rest"><p>During a computational thinking project, she was eager to build a Sherlock Holmes mystery game. But first, she needed to learn how to design the game: its rules, clues and logic. So we put the big idea on hold and worked through the building blocks.</p><p>By the time she returned to it, she could bring her own idea to life. AI helped with the building, but the thinking was hers.</p><p>For our scientific thinking project, she did everything herself: observing, asking questions, testing ideas and recording what she discovered in a paper journal. AI came in only later, for illustrations.</p></div>
 </details>
-</div>
-<div class="shelf">
-<h3>What independent thinking looks like</h3>
-<p class="muted">Written &amp; Designed by a 10-Year-Old Using ThinkFirst Principles.</p>
-<div class="books">
-<a class="book" href="https://www.amazon.in/Computational-Thinking-Pre-Teens-9-year-olds-thinking-ebook/dp/B0GX2XH9V2/" target="_blank" rel="noopener noreferrer">
-<div class="cover"><img src="covers/computational-thinking.jpg" width="309" height="500" loading="lazy" alt="Book cover: Computational Thinking for Pre-Teens, eleven short stories on growing up and thinking clearly"></div>
-<b>Computational Thinking for Pre-Teens</b><span>11 short stories on growing up and thinking clearly</span><span class="go">View on Amazon.in &rarr;</span>
-</a>
-<a class="book" href="https://www.amazon.in/Scientific-Thinking-Pre-Teens-Habits-10-Year-Old-ebook/dp/B0HHVYTS6R/" target="_blank" rel="noopener noreferrer">
-<div class="cover"><img src="covers/scientific-thinking.jpg" width="402" height="500" loading="lazy" alt="Book cover: Scientific Thinking for Pre-Teens, can Yami find out who The Gatekeeper actually is?"></div>
-<b>Scientific Thinking for Pre-Teens</b><span>6 habits, tried and tested by a 10-year-old</span><span class="go">View on Amazon.in &rarr;</span>
-</a>
-</div>
-</div>
-</div>
 </section>
 
 <section id="privacy" class="t-white">
