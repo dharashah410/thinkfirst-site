@@ -55,6 +55,17 @@ section{padding:36px 0}section>.wrap>h2,section>h2{font-size:clamp(1.55rem,3.4vw
 .composer{margin-top:auto;display:flex;gap:8px;align-items:center;background:var(--surface);border:1px solid var(--kid-line);border-radius:24px;padding:6px 6px 6px 14px;font-size:.85rem;color:var(--muted)}.composer b{margin-left:auto;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--accent-ink)}.composer svg{width:16px;height:16px}
 .grid3{display:grid;gap:16px;grid-template-columns:repeat(3,1fr)}.grid2{display:grid;gap:16px;grid-template-columns:repeat(2,1fr)}
 .feat{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:18px}.feat .pic{margin-bottom:6px}.feat h3{font-size:1.08rem;margin-bottom:4px}.feat p{margin:0;color:var(--muted);font-size:.95rem}
+.story{display:grid;gap:26px;grid-template-columns:1.25fr .75fr;align-items:start}.story .text p{margin:0 0 14px;max-width:38em}
+.story .pull{margin:18px 0 0;padding:16px 18px;border-left:5px solid var(--sun);background:var(--sun-soft);border-radius:0 16px 16px 0;font-weight:600}
+.story .proj{display:grid;gap:14px}.story .proj>div{background:var(--surface);border:2px solid var(--line);border-radius:20px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.story .proj b{display:block;line-height:1.3;margin-bottom:2px}.story .proj span{color:var(--muted);font-size:.93rem}.story .proj small{display:block;margin-top:6px}
+.books{display:grid;gap:22px;grid-template-columns:repeat(2,1fr);max-width:760px}
+.book{display:flex;flex-direction:column;background:var(--surface);border:2px solid var(--line);border-radius:22px;padding:16px;text-decoration:none;color:var(--ink);transition:transform .15s,border-color .15s,box-shadow .15s}
+.book:hover{border-color:var(--accent);transform:translateY(-3px);box-shadow:0 14px 28px rgba(28,37,64,.14)}
+.book .cover{display:grid;place-items:center;background:var(--sky-soft);border-radius:14px;padding:12px;margin-bottom:12px}
+.book img{display:block;max-width:100%;height:auto;max-height:340px;width:auto;border-radius:6px;box-shadow:0 8px 18px rgba(28,37,64,.25)}
+.book b{font:700 1.05rem "Space Grotesk",system-ui,sans-serif;line-height:1.25}.book span{color:var(--muted);font-size:.92rem;margin-top:4px}
+.book .go{margin-top:12px;color:var(--accent);font-weight:600;font-size:.95rem}
 .flow{display:grid;gap:14px;grid-template-columns:repeat(3,1fr)}.flow>div{border-radius:22px;padding:20px;border:2px solid var(--line);background:var(--surface)}
 .flow .a{background:var(--accent-soft)}.flow .b{background:var(--sun-soft)}.flow .c{background:var(--ok-soft)}.flow h3{font-size:1.1rem;margin:8px 0 4px}.flow p{margin:0;color:var(--ink);opacity:.85}
 .dl{display:grid;gap:22px;grid-template-columns:auto 1fr;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:24px}
@@ -64,7 +75,7 @@ section{padding:36px 0}section>.wrap>h2,section>h2{font-size:clamp(1.55rem,3.4vw
 .os{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px}.os h3{font-size:1.05rem;margin-bottom:6px}
 details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:8px 0}summary{font-weight:600;cursor:pointer}details p{margin:8px 0 2px;color:var(--muted)}
 footer{border-top:1px solid var(--line);margin-top:28px;padding:22px 0 44px;display:flex;gap:18px;flex-wrap:wrap;align-items:center;color:var(--muted);font-size:.9rem}footer .name{display:flex;gap:8px;align-items:center;color:var(--ink);font-weight:700}
-@media(max-width:820px){.hero,.shots,.dl{grid-template-columns:1fr}.tiles,.steps,.grid3,.grid2,.flow{grid-template-columns:1fr}.band{border-radius:20px;padding:22px 16px}.lanes{grid-template-columns:1fr}header.top nav{margin-left:0}.art{max-width:360px}.kid{grid-template-columns:1fr}.kid .side{display:none}}
+@media(max-width:820px){.hero,.shots,.dl,.story,.books{grid-template-columns:1fr}.tiles,.steps,.grid3,.grid2,.flow{grid-template-columns:1fr}.band{border-radius:20px;padding:22px 16px}.lanes{grid-template-columns:1fr}header.top nav{margin-left:0}.art{max-width:360px}.kid{grid-template-columns:1fr}.kid .side{display:none}}
 </style>
 </head>
 <body>
@@ -97,7 +108,7 @@ footer{border-top:1px solid var(--line);margin-top:28px;padding:22px 0 44px;disp
 </g><g id="d-speech" class="L"><path  fill="var(--surface)" d="M12 18c0-3 3-6 6-6h28c3 0 6 3 6 6v16c0 3-3 6-6 6H30l-9 9v-9h-3c-3 0-6-3-6-6z" /><path  d="M22 24h20M22 31h12" /></g><g id="d-answer" class="L"><path  fill="var(--surface)" d="M12 18c0-3 3-6 6-6h28c3 0 6 3 6 6v16c0 3-3 6-6 6H30l-9 9v-9h-3c-3 0-6-3-6-6z" /><path  stroke="var(--accent)" stroke-width="4" d="M23 26l6 6 12-13" /></g><g id="d-bulb" class="L"><path  fill="var(--sun)" d="M32 10c-9 0-15 6-15 14 0 5 2 8 5 11 2 2 3 4 3 7h14c0-3 1-5 3-7 3-3 5-6 5-11 0-8-6-14-15-14z" /><path  d="M26 50h12M28 55h8M32 2v3M10 12l3 3M54 12l-3 3" /></g><g id="d-magnifier" class="L"><circle  cx="27" cy="27" r="15" fill="var(--surface)" /><path  stroke-width="5" d="M38 38l16 16" /><path  stroke="var(--accent)" d="M20 27l5 5 9-10" /></g><g id="d-spark" class="L"><path  fill="var(--sun)" d="M32 8l5 16 16 3-12 11 3 16-12-9-12 9 3-16L11 27l16-3z" /></g><g id="d-flag" class="L"><path  d="M18 56V10" /><path  fill="var(--accent)" d="M18 12h30l-8 9 8 9H18" /></g><g id="d-palette" class="L"><path  fill="var(--surface)" d="M32 8C16 8 6 20 6 32c0 11 9 21 20 21 5 0 6-3 4-6-2-4 1-8 6-8h9c6 0 11-4 11-10C56 17 46 8 32 8z" /><circle cx="20" cy="27" r="3.5" fill="#ff8a7a" /><circle cx="30" cy="19" r="3.5" fill="var(--sun)" /><circle cx="42" cy="21" r="3.5" fill="var(--accent)" /><circle cx="47" cy="32" r="3.5" fill="#6aaef2" /></g><g id="d-people" class="L"><circle  cx="24" cy="20" r="7" fill="var(--sun)" /><circle  cx="43" cy="23" r="6" fill="var(--surface)" /><path  d="M10 50c0-9 6-15 14-15s14 6 14 15M36 49c1-7 5-11 10-11s9 4 9 11" /></g><g id="d-shield" class="L"><path  fill="var(--surface)" d="M32 8l20 7v15c0 13-9 22-20 26-11-4-20-13-20-26V15z" /><path  stroke="var(--accent)" stroke-width="4" d="M22 31l7 7 14-15" /></g><g id="d-question" class="L"><path  stroke-width="4" d="M21 22c0-6 5-10 11-10s11 4 11 10c0 5-4 7-8 10-2 2-3 4-3 7" /><circle cx="32" cy="51" r="3" fill="var(--ink)" /></g><g id="d-heart" class="L"><path  fill="#ff8a7a" d="M32 54C12 40 8 28 8 21c0-7 5-12 12-12 5 0 9 3 12 7 3-4 7-7 12-7 7 0 12 5 12 12 0 7-4 19-24 33z" /></g><g id="d-eye" class="L"><path  fill="var(--surface)" d="M6 32c8-14 18-20 26-20s18 6 26 20c-8 14-18 20-26 20S14 46 6 32z" /><circle  cx="32" cy="32" r="9" fill="var(--accent-soft)" /><circle cx="32" cy="32" r="4" fill="var(--ink)" /></g><g id="d-hand" class="L"><path  fill="var(--surface)" d="M20 38V20c0-3 5-3 5 0v10V14c0-3 5-3 5 0v16V16c0-3 5-3 5 0v14V22c0-3 5-3 5 0v18c0 9-5 15-14 15-8 0-13-5-16-13l-3-8c-1-3 3-5 5-2z" /></g><g id="d-pencil" class="L"><path  fill="var(--sun)" d="M12 52l4-14 26-26 10 10-26 26z" /><path  d="M38 16l10 10M12 52l10-4" /></g><g id="d-notebook" class="L"><rect  x="16" y="8" width="34" height="48" rx="4" fill="var(--surface)" /><path  d="M16 18h-5M16 28h-5M16 38h-5M26 20h16M26 28h16M26 36h10" /></g><g id="d-signpost" class="L"><path  d="M30 8v48" /><path  fill="var(--accent-soft)" d="M30 14h20l6 6-6 6H30z" /><path  fill="var(--sun)" d="M30 32H14l-6 6 6 6h16z" /></g><g id="d-book" class="L"><path  fill="var(--surface)" d="M8 16c8-3 17-3 24 2 7-5 16-5 24-2v32c-8-3-17-3-24 2-7-5-16-5-24-2z" /><path  d="M32 18v32" /></g><g id="d-thought" class="L"><path  fill="var(--surface)" d="M16 38c-5 0-8-3-8-8 0-4 3-8 8-8 1-6 6-10 12-10 5 0 9 3 11 7 6-1 12 3 12 9 0 6-4 10-10 10z" /><circle  cx="24" cy="49" r="3" fill="var(--surface)" /><circle  cx="18" cy="57" r="2" fill="var(--surface)" /></g><g id="d-lock" class="L"><rect  x="16" y="28" width="32" height="26" rx="5" fill="var(--sun)" /><path  d="M22 28v-6c0-6 4-10 10-10s10 4 10 10v6M32 41v6" /><circle cx="32" cy="39" r="3" fill="var(--ink)" /></g><g id="d-scales" class="L"><path  d="M32 10v40M20 54h24M12 20h40" /><path  fill="var(--sun-soft)" d="M12 20l-6 14c0 4 12 4 12 0zM52 20l-6 14c0 4 12 4 12 0z" /></g><g id="d-friend" class="L"><circle  cx="32" cy="32" r="22" fill="var(--sun)" /><circle cx="24" cy="28" r="2.5" fill="var(--ink)" /><circle cx="40" cy="28" r="2.5" fill="var(--ink)" /><path  d="M22 38c4 7 16 7 20 0" /></g><g id="d-docs" class="L"><rect  x="12" y="16" width="26" height="34" rx="3" fill="var(--surface)" /><rect  x="26" y="10" width="26" height="34" rx="3" fill="var(--sun-soft)" /><path  d="M32 20h14M32 27h14M32 34h9" /></g></defs></svg>
 <div class="wrap">
 <header class="top"><a class="name" href="#top"><svg width="44" height="44" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#logo"/></svg>ThinkFirst</a>
-<nav aria-label="Main"><a href="#how">How it works</a><a href="#privacy">Privacy</a><a href="#faq">Questions</a><a class="cta" href="#download">Download</a></nav></header>
+<nav aria-label="Main"><a href="#how">How it works</a><a href="#story">How it started</a><a href="#privacy">Privacy</a><a href="#faq">Questions</a><a class="cta" href="#download">Download</a></nav></header>
 
 <main id="top">
 <div class="hero">
@@ -183,6 +194,39 @@ make informed decisions, even before their child is ready to use AI.</p></div>
 <div class="feat"><svg class="pic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M10 30c-1-13 9-22 22-21s23 9 22 23-9 22-23 21S11 44 10 30z" fill="var(--blob-green)"/><use href="#d-eye"/></svg><h3>Chats stay private</h3><p>Chats aren't saved by default. If you choose to turn saving on, your child knows you can read them.</p></div>
 <div class="feat"><svg class="pic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M8 34c0-14 8-25 23-25s25 10 24 24-10 22-24 22S8 47 8 34z" fill="var(--blob-sky)"/><use href="#d-hand"/></svg><h3>Help when you need it</h3><p>When something worries your child, they can find guidance on what to do and how to talk to you about it.</p></div>
 <div class="feat"><svg class="pic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M11 26c3-11 14-17 26-15s19 12 17 25-12 19-25 18S8 38 11 26z" fill="var(--blob-sun)"/><use href="#d-speech"/></svg><h3>Plain language</h3><p>Short, calm wording, in English for now.</p></div>
+</div>
+</section>
+
+<section id="story">
+<h2>How this started</h2>
+<div class="story">
+<div class="text">
+<p>ThinkFirst grew out of two projects I did with my daughter when she was 9 and 10.</p>
+<p>During a computational thinking project, she was eager to build a Sherlock Holmes mystery game. But first, she needed to learn how to design the game: its rules, clues and logic. So we put the big idea on hold and worked through the building blocks.</p>
+<p>By the time she returned to it, she could bring her own idea to life. AI helped with the building, but the thinking was hers.</p>
+<p>For our scientific thinking project, she did everything herself: observing, asking questions, testing ideas and recording what she discovered in a paper journal. AI came in only later, for illustrations.</p>
+<p>Both projects became books. But what mattered most wasn&rsquo;t what she made. It was what she learned by making it.</p>
+<p class="pull">I wanted AI to expand what she could do, without taking away the chance to discover what she could do herself. That&rsquo;s why I built ThinkFirst.</p>
+</div>
+<div class="proj" aria-label="The two projects">
+<div><svg class="pic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M10 30c-1-13 9-22 22-21s23 9 22 23-9 22-23 21S11 44 10 30z" fill="var(--blob-sky)"/><use href="#d-magnifier"/></svg><p style="margin:0"><b>Computational thinking</b><span>A Sherlock Holmes mystery game. Rules, clues and logic first, then AI helped with the building.</span><small>The thinking was hers.</small></p></div>
+<div><svg class="pic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M8 34c0-14 8-25 23-25s25 10 24 24-10 22-24 22S8 47 8 34z" fill="var(--blob-sun)"/><use href="#d-notebook"/></svg><p style="margin:0"><b>Scientific thinking</b><span>Observing, asking, testing and recording in a paper journal. AI came in later, only for illustrations.</span><small>She did everything herself.</small></p></div>
+</div>
+</div>
+</section>
+
+<section id="independent">
+<h2>What independent thinking looks like</h2>
+<p class="intro">Written &amp; Designed by a 10-Year-Old Using ThinkFirst Principles.</p>
+<div class="books">
+<a class="book" href="https://www.amazon.in/Computational-Thinking-Pre-Teens-9-year-olds-thinking-ebook/dp/B0GX2XH9V2/" target="_blank" rel="noopener noreferrer">
+<div class="cover"><img src="covers/computational-thinking.jpg" width="309" height="500" loading="lazy" alt="Book cover: Computational Thinking for Pre-Teens, eleven short stories on growing up and thinking clearly"></div>
+<b>Computational Thinking for Pre-Teens</b><span>11 short stories on growing up and thinking clearly</span><span class="go">View on Amazon.in &rarr;</span>
+</a>
+<a class="book" href="https://www.amazon.in/Scientific-Thinking-Pre-Teens-Habits-10-Year-Old-ebook/dp/B0HHVYTS6R/" target="_blank" rel="noopener noreferrer">
+<div class="cover"><img src="covers/scientific-thinking.jpg" width="402" height="500" loading="lazy" alt="Book cover: Scientific Thinking for Pre-Teens, can Yami find out who The Gatekeeper actually is?"></div>
+<b>Scientific Thinking for Pre-Teens</b><span>6 habits, tried and tested by a 10-year-old</span><span class="go">View on Amazon.in &rarr;</span>
+</a>
 </div>
 </section>
 
