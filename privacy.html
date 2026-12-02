@@ -77,7 +77,9 @@ section{padding:36px 0}section>.wrap>h2,section>h2{font-size:clamp(1.55rem,3.4vw
 .proj p{margin:8px 0 12px;color:var(--muted);font-size:1rem;line-height:1.65}
 .proj .go{color:var(--accent);font-weight:600;font-size:.95rem}
 #story .caption{font-size:.85rem;font-style:italic;color:var(--muted);margin:-14px 0 22px}
-#story .pull{font-weight:700;font-style:italic;font-size:1.12rem;line-height:1.65;max-width:46em;margin:0 0 24px}
+#story .pull{font-weight:400;font-style:normal;font-size:1.12rem;line-height:1.95;max-width:46em;margin:0 0 24px}
+#story .hl{background:linear-gradient(transparent 62%,var(--sun) 62%,var(--sun) 92%,transparent 92%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+@media (prefers-color-scheme:dark){#story .hl{background:linear-gradient(transparent 62%,rgba(255,197,51,.38) 62%,rgba(255,197,51,.38) 92%,transparent 92%)}}
 #story details.more{background:none;border:0;padding:0;margin:0}
 #story details.more summary{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border:1.5px solid var(--accent);border-radius:999px;background:var(--surface);color:var(--accent);font-weight:600;cursor:pointer;list-style:none}
 #story details.more summary::-webkit-details-marker{display:none}#story details.more summary::after{content:"\25B8";transition:transform .15s}#story details.more[open] summary::after{transform:rotate(90deg)}

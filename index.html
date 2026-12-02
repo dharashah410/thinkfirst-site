@@ -77,7 +77,9 @@ section{padding:36px 0}section>.wrap>h2,section>h2{font-size:clamp(1.55rem,3.4vw
 .proj p{margin:8px 0 12px;color:var(--muted);font-size:1rem;line-height:1.65}
 .proj .go{color:var(--accent);font-weight:600;font-size:.95rem}
 #story .caption{font-size:.85rem;font-style:italic;color:var(--muted);margin:-14px 0 22px}
-#story .pull{font-weight:700;font-style:italic;font-size:1.12rem;line-height:1.65;max-width:46em;margin:0 0 24px}
+#story .pull{font-weight:400;font-style:normal;font-size:1.12rem;line-height:1.95;max-width:46em;margin:0 0 24px}
+#story .hl{background:linear-gradient(transparent 62%,var(--sun) 62%,var(--sun) 92%,transparent 92%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+@media (prefers-color-scheme:dark){#story .hl{background:linear-gradient(transparent 62%,rgba(255,197,51,.38) 62%,rgba(255,197,51,.38) 92%,transparent 92%)}}
 #story details.more{background:none;border:0;padding:0;margin:0}
 #story details.more summary{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border:1.5px solid var(--accent);border-radius:999px;background:var(--surface);color:var(--accent);font-weight:600;cursor:pointer;list-style:none}
 #story details.more summary::-webkit-details-marker{display:none}#story details.more summary::after{content:"\25B8";transition:transform .15s}#story details.more[open] summary::after{transform:rotate(90deg)}
@@ -224,7 +226,7 @@ footer{border-top:1px solid var(--line);margin-top:28px;padding:22px 0 44px;disp
 <a class="proj" href="https://www.amazon.in/Scientific-Thinking-Pre-Teens-Habits-10-Year-Old-ebook/dp/B0HHVYTS6R/" target="_blank" rel="noopener noreferrer"><img src="covers/scientific-thinking.jpg" width="402" height="500" loading="lazy" alt="Book cover: Scientific Thinking for Pre-Teens, can Yami find out who The Gatekeeper actually is?"><div><b>Scientific Thinking for Pre-Teens</b><p>6 habits, tried and tested by a 10-year-old. A mysterious book, a spooky Gatekeeper, and a challenge: master the six habits of scientific thinking, or stay trapped.</p><span class="go">View on Amazon.in &rarr;</span></div></a>
 </div>
 <p class="caption">Written &amp; Designed by a 10-Year-Old Using ThinkFirst Principles.</p>
-<p class="pull">I wanted AI to expand what she could do, without taking away the chance to discover what she could do herself. You shouldn&rsquo;t have to choose between banning AI completely or letting it do your child&rsquo;s thinking for them. That&rsquo;s why I built ThinkFirst.</p>
+<p class="pull"><span class="hl">I wanted AI to expand what she could do, without taking away the chance to discover what she could do herself. You shouldn&rsquo;t have to choose between banning AI completely or letting it do your child&rsquo;s thinking for them. That&rsquo;s why I built ThinkFirst.</span></p>
 <details class="more"><summary><span class="m">Read the full story</span><span class="l">Show less</span></summary>
 <div class="rest"><p>During a computational thinking project, she was eager to build a Sherlock Holmes mystery game. But first, she needed to learn how to design the game: its rules, clues and logic. So we put the big idea on hold and worked through the building blocks.</p><p>By the time she returned to it, she could bring her own idea to life. AI helped with the building, but the thinking was hers.</p><p>For our scientific thinking project, she did everything herself: observing, asking questions, testing ideas and recording what she discovered in a paper journal. AI came in only later, for illustrations.</p></div>
 </details>
