@@ -23,7 +23,7 @@ header.top nav a.cta{background:var(--accent);color:var(--accent-ink);font-weigh
 .btn.sun{background:var(--sun);border-color:var(--sun);color:var(--sun-ink)}.btn.ghost{background:var(--surface);color:var(--accent)}
 .btn[aria-disabled="true"]{background:transparent;color:var(--muted);border-color:var(--line);pointer-events:none}
 
-.hero{position:relative;padding:28px 0 36px;display:grid;gap:20px;grid-template-columns:1.05fr .95fr;align-items:center}
+.hero{position:relative;padding:28px 0 48px;display:grid;gap:20px;grid-template-columns:1.05fr .95fr;align-items:center}
 .hero h1{font-size:clamp(2.2rem,5.4vw,3.4rem);letter-spacing:-.015em}.hero h1 em{font-style:normal;color:var(--accent);background:linear-gradient(transparent 62%,var(--sun) 62%,var(--sun) 92%,transparent 92%)}
 .hero p.lead{font-size:1.15rem;color:var(--muted);margin:16px 0 22px;max-width:30em}
 .art{position:relative;aspect-ratio:1/.92;width:100%;max-width:470px;margin:0 auto}.art svg.bg{position:absolute;inset:0;width:100%;height:100%}
@@ -41,6 +41,7 @@ section{padding:36px 0}section>.wrap>h2,section>h2{font-size:clamp(1.55rem,3.4vw
 .steps li::after{content:counter(s);position:absolute;right:16px;top:14px;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:700}
 .steps h3{font-size:1.15rem;margin:10px 0 4px}.steps p{margin:0;color:var(--muted)}
 .t-sky,.t-white,.t-sun{background:var(--t);box-shadow:0 0 0 100vmax var(--t);clip-path:inset(0 -100vmax)}
+#situations{padding-top:52px;padding-bottom:48px}
 .t-sky{--t:var(--sky-soft)}.t-white{--t:var(--surface)}.t-sun{--t:var(--sun-soft)}
 .pic.xl{width:104px;height:104px}
 .steps{gap:18px}.steps li{text-align:center;padding:26px 18px 22px;border-radius:24px;display:flex;flex-direction:column;align-items:center}
@@ -48,7 +49,7 @@ section{padding:36px 0}section>.wrap>h2,section>h2{font-size:clamp(1.55rem,3.4vw
 
 .steps h3{font-size:1.15rem;margin:12px 0 4px}.steps p{font-size:1rem}
 
-.facts{list-style:none;margin:6px 0 10px;padding:14px 18px;display:grid;grid-template-columns:repeat(5,1fr);gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:22px}
+.facts{list-style:none;margin:6px 0 56px;padding:14px 18px;display:grid;grid-template-columns:repeat(5,1fr);gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:22px}
 .facts li{display:flex;gap:10px;align-items:center;min-width:0}.facts .sm{width:46px;height:46px}.facts b{display:block;font:700 1.12rem "Space Grotesk",system-ui,sans-serif;line-height:1.15}.facts span{display:block;color:var(--muted);font-size:.85rem;line-height:1.25}
 @media(max-width:820px){.facts{grid-template-columns:repeat(2,1fr)}}@media(max-width:480px){.grid4{grid-template-columns:1fr}}
 .shotgrid{display:grid;gap:26px;grid-template-columns:repeat(2,1fr);margin-top:8px}
@@ -148,7 +149,7 @@ footer{border-top:1px solid var(--line);margin-top:28px;padding:22px 0 44px;disp
 <li><svg class="pic sm" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M8 34c0-14 8-25 23-25s25 10 24 24-10 22-24 22S8 47 8 34z" fill="var(--blob-sky)"/><g class="L"><rect x="14" y="17" width="36" height="25" rx="3" fill="var(--surface)"/><path d="M8 49h48"/></g></svg><div><b>Mac &amp; PC</b><span>Windows too</span></div></li>
 </ul>
 
-<section>
+<section class="t-white" id="situations">
 <h2>AI doesn't need to be part of everything.</h2>
 <p class="intro">Different situations need different boundaries.</p>
 <div class="tiles">
