@@ -23,14 +23,15 @@ header.top nav a.cta{background:var(--accent);color:var(--accent-ink);font-weigh
 .btn.sun{background:var(--sun);border-color:var(--sun);color:var(--sun-ink)}.btn.ghost{background:var(--surface);color:var(--accent)}
 .btn[aria-disabled="true"]{background:transparent;color:var(--muted);border-color:var(--line);pointer-events:none}
 
-.hero{position:relative;padding:28px 0 48px;display:grid;gap:20px;grid-template-columns:1.05fr .95fr;align-items:center}
+.hero{position:relative;padding:28px 0 48px;display:grid;gap:40px;grid-template-columns:.9fr 1.1fr;align-items:center}
 .hero h1{font-size:clamp(2.2rem,5.4vw,3.4rem);letter-spacing:-.015em}.hero h1 em{font-style:normal;color:var(--accent);background:linear-gradient(transparent 62%,var(--sun) 62%,var(--sun) 92%,transparent 92%)}
 .hero p.lead{font-size:1.15rem;color:var(--muted);margin:16px 0 22px;max-width:30em}
-.art{position:relative;aspect-ratio:1/.92;width:100%;max-width:470px;margin:0 auto}.art svg.bg{position:absolute;inset:0;width:100%;height:100%}
-.art .face{position:absolute;left:50%;top:50%;width:46%;transform:translate(-50%,-50%);filter:drop-shadow(0 10px 18px rgba(36,86,200,.25))}
-.chip{position:absolute;display:grid;place-items:center;width:20%;aspect-ratio:1;border-radius:22px;background:var(--surface);border:2px solid var(--line);box-shadow:0 6px 14px rgba(28,37,64,.12);animation:bob 5s ease-in-out infinite}
-.chip svg{width:78%;height:78%}.chip.c1{left:3%;top:8%}.chip.c2{right:2%;top:2%;animation-delay:-1.5s}.chip.c3{left:0;bottom:12%;animation-delay:-3s}.chip.c4{right:4%;bottom:6%;animation-delay:-2.2s}
-@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-9px) rotate(2deg)}}
+.stage{position:relative;padding:0 0 30px 22px}
+.win{border-radius:16px;overflow:hidden;background:var(--surface);box-shadow:0 30px 60px -20px rgba(28,37,64,.35),0 0 0 1px var(--line)}
+.win .bar{height:26px;background:var(--accent-soft);display:flex;gap:6px;align-items:center;padding:0 12px}.win .bar i{width:9px;height:9px;border-radius:50%;background:var(--line)}
+.win img,.small img{display:block;width:100%;height:auto}
+.small{position:absolute;left:-14px;bottom:0;width:46%;border-radius:12px;overflow:hidden;box-shadow:0 20px 40px -14px rgba(28,37,64,.4),0 0 0 1px var(--line);background:var(--surface)}
+.tag{position:absolute;right:-6px;top:-14px;z-index:1;background:var(--sun);color:var(--sun-ink);font-weight:700;font-size:.85rem;padding:6px 12px;border-radius:999px;box-shadow:0 6px 14px -6px rgba(0,0,0,.4)}
 section{padding:64px 0}@media(max-width:600px){section{padding:44px 0}}section>.wrap>h2,section>h2{font-size:clamp(1.55rem,3.4vw,2.1rem);margin-bottom:8px}section .intro{color:var(--muted);margin:0 0 22px;max-width:40em;font-size:1.05rem}
 .band{background:var(--sky-soft);border-radius:28px;margin:0 -8px;padding:32px 28px}
 .pic{width:64px;height:64px;flex:none}.pic.sm{width:46px;height:46px}.pic.lg{width:84px;height:84px}
@@ -130,14 +131,7 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:22px 0 44px;disp
 <p class="lead">Don't choose between banning AI or letting it take over your child's learning.<br><br>ThinkFirst adapts to the moment: answering curious questions, holding back until they try homework first, with your family's rules built in.</p>
 <a class="btn" href="#download"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg>Download the beta</a><a class="btn ghost" href="#how">See how it works</a>
 </div>
-<div class="art" aria-hidden="true">
-<svg class="bg" viewBox="0 0 470 430" focusable="false"><path d="M60 215C40 120 110 40 230 36s200 60 205 165-60 190-190 192S78 310 60 215z" fill="var(--blob-sky)"/><path d="M300 40c60-20 130 20 128 90-1 50-55 80-100 62S250 70 300 40z" fill="var(--blob-sun)" opacity=".85"/><path d="M20 330c10-50 70-70 110-40s30 90-20 105S10 380 20 330z" fill="var(--blob-coral)" opacity=".9"/></svg>
-<svg class="face" viewBox="0 0 64 64" focusable="false"><use href="#logo"/></svg>
-<div class="chip c1"><svg viewBox="0 0 64 64"><use href="#d-bulb"/></svg></div>
-<div class="chip c2"><svg viewBox="0 0 64 64"><use href="#d-question"/></svg></div>
-<div class="chip c3"><svg viewBox="0 0 64 64"><use href="#d-notebook"/></svg></div>
-<div class="chip c4"><svg viewBox="0 0 64 64"><use href="#d-shield"/></svg></div>
-</div>
+<div class="stage"><span class="tag">Child chat</span><div class="win"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="screens/child-chat.webp" width="2000" height="1255" alt="The child chat screen: the helper asks the child to try first"></div><div class="small"><img src="screens/parent-guidance.webp" width="2000" height="1468" alt="The parent screen: guidance by age"></div></div>
 </div>
 
 <ul class="facts" aria-label="At a glance">
