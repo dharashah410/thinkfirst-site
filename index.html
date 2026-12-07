@@ -91,6 +91,7 @@ section{padding:64px 0}@media(max-width:600px){section{padding:44px 0}}section>.
 .flow .a{background:var(--accent-soft)}.flow .b{background:var(--sun-soft)}.flow .c{background:var(--ok-soft)}.flow h3{font-size:1.1rem;margin:8px 0 4px}.flow p{margin:0;color:var(--ink);opacity:.85}
 .dl{display:grid;gap:22px;grid-template-columns:auto 1fr;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:24px}
 .appicon{width:112px;height:112px;border-radius:26px;background:var(--accent-soft);display:grid;place-items:center;box-shadow:0 10px 22px rgba(36,86,200,.25);border:1px solid var(--line)}.appicon svg{width:78%;height:78%}
+.dlhead{display:flex;gap:20px;align-items:center;margin-bottom:22px}.dlhead h2{margin-bottom:6px}.dlhead .appicon{width:88px;height:88px;border-radius:22px;flex:none}@media(max-width:600px){.dlhead{gap:14px}.dlhead .appicon{width:64px;height:64px;border-radius:16px}}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0}
 .note{background:var(--warn-soft);border:1px solid var(--warn);border-radius:14px;padding:14px;margin:14px 0}.muted{color:var(--muted)}ol li{margin-bottom:6px}small{color:var(--muted)}
 .os{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px 18px;margin:0}.os summary{font:700 1.05rem "Space Grotesk",system-ui,sans-serif}.os[open] summary{margin-bottom:8px}.os-grid{align-items:start}
@@ -207,7 +208,7 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:22px 0 44px;disp
 
 <section class="t-white">
 <h2>AI that helps them think, not think for them.</h2>
-<p class="intro"><b>Designed around childhood, not screen time.</b> Most apps are built to keep kids clicking. ThinkFirst is built to let them finish what they came for and step away: back to physical books, hands-on play, and real-world interactions.</p>
+<p class="intro">Most apps are built to keep kids clicking. ThinkFirst is built for childhood, not screen time: your child finishes what they came for, then steps away, back to books, hands-on play and real people.</p>
 <div class="grid4">
 <div class="feat"><svg class="pic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M10 30c-1-13 9-22 22-21s23 9 22 23-9 22-23 21S11 44 10 30z" fill="var(--blob-sky)"/><use href="#d-book"/></svg><h3>Guidance by age</h3><p>Different roles for AI at each stage.</p></div>
 <div class="feat"><svg class="pic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M8 34c0-14 8-25 23-25s25 10 24 24-10 22-24 22S8 47 8 34z" fill="var(--blob-sun)"/><use href="#d-lock"/></svg><h3>Rules that stick</h3><p>More AI use always needs your PIN.</p></div>
@@ -217,16 +218,11 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:22px 0 44px;disp
 </section>
 
 <section id="download">
-<h2>Try ThinkFirst</h2>
-<p class="intro">ThinkFirst is free to use and currently in beta. We're testing it with a small group of families.</p>
-<div class="dl">
-<div class="appicon"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#logo"/></svg></div>
-<div>
-<h3 style="font-size:1.3rem">Available for Mac and Windows</h3>
-<p class="muted" style="margin:4px 0 8px">Chat uses your own ChatGPT account and you need an internet connection to use chat.</p>
+<div class="dlhead"><div class="appicon"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#logo"/></svg></div>
+<div><h2>Try ThinkFirst</h2>
+<p class="intro" style="margin-bottom:0">ThinkFirst is free to use and currently in beta. We're testing it with a small group of families.</p></div></div>
 <div data-group="app"></div>
-</div>
-</div>
+<p class="muted" style="margin:6px 0 0">Chat uses your own ChatGPT account and you need an internet connection to use chat.</p>
 
 <h3 id="first-open" style="margin-top:26px">Opening it for the first time</h3>
 <div class="note"><b>Your computer will warn you the first time.</b> The app is not signed with a paid developer certificate, so macOS and Windows ask you to confirm. It is a one-time step.</div>
