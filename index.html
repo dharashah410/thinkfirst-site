@@ -56,14 +56,8 @@ main.tf-main{padding-bottom:0!important}
 .tf-shot-frame img{display:block;width:100%;height:auto}
 .tf-always small{font-size:11px;font-weight:600;opacity:.65;margin-left:4px}
 </style>
-<style>/* downloads and first-open steps */
+<style>
 a[href],button:not(:disabled){cursor:pointer}
-.tf-dl-buttons a[aria-disabled="true"]{opacity:.55;pointer-events:none}
-.tf-first-open{max-width:620px;margin:22px auto 12px;font-size:14px;line-height:1.6}
-.tf-first-open b{background:#FFF7BC;color:#161513;padding:1px 5px;border-radius:4px}
-.tf-os{max-width:620px;margin:0 auto 8px;text-align:left;font-size:14px;line-height:1.6;border:1px solid rgba(127,140,165,.35);border-radius:12px;padding:10px 16px}
-.tf-os summary{font-weight:700;cursor:pointer}
-.tf-os ol{margin:8px 0 2px;padding-left:20px}
 .is-dark-sunlight .vasu-footer-meta{color:#c9d4e8!important}
 </style>
 </head>
@@ -83,7 +77,7 @@ a[href],button:not(:disabled){cursor:pointer}
         </nav>
       </div>
       <div class="vasu-top-cta">
-        <a class="vasu-download-btn vasu-download-btn-sm" href="#get-started">
+        <a class="vasu-download-btn vasu-download-btn-sm" href="download.html">
           <span>Download free</span>
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg>
         </a>
@@ -99,7 +93,7 @@ a[href],button:not(:disabled){cursor:pointer}
           ThinkFirst pairs Thinking Books that build the habit offline with a calm AI app that holds your family’s boundaries when your child uses AI.
         </p>
         <div class="tf-hero-actions">
-          <a class="vasu-download-btn vasu-download-btn-sm" href="#get-started">
+          <a class="vasu-download-btn vasu-download-btn-sm" href="download.html">
             <span>Download free</span>
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg>
           </a>
@@ -385,19 +379,8 @@ a[href],button:not(:disabled){cursor:pointer}
           <p class="tf-lead" style="max-width: 540px; margin: 0 auto;">
             Free desktop app for Mac &amp; Windows using the free or paid ChatGPT account you already have — plus two Thinking Books, written by kids for kids.
           </p>
-          <div class="tf-dl-buttons" id="download" data-group="app"></div>
-          <p class="tf-quiet-note">Chat uses your own ChatGPT account and you need an internet connection to use chat.</p>
-          <p class="tf-first-open" id="first-open"><b>Seeing a warning? That&rsquo;s expected.</b> ThinkFirst isn&rsquo;t signed with a paid developer certificate yet, so your computer asks you to confirm the first time you open it. You only do this once.</p>
-          <details class="tf-os" id="os-mac"><summary>On a Mac</summary><ol>
-<li>Unzip the download (double-click the zip). Drag the app into your Applications folder, or leave it where it is.</li>
-<li>Double-click the app. A message says it cannot be checked for malicious software. Click <b>Done</b> (not &ldquo;Move to Trash&rdquo;).</li>
-<li>Open <b>System Settings</b>, then <b>Privacy &amp; Security</b>. Scroll down to the message about the app and click <b>Open Anyway</b>. Enter your Mac password.</li>
-<li>On an older Mac: right-click the app, choose <b>Open</b>, then click <b>Open</b> in the box.</li></ol></details>
-<details class="tf-os" id="os-win"><summary>On Windows</summary><ol>
-<li>Unzip the download (right-click it, then <b>Extract All</b>).</li>
-<li>Open the folder and double-click the installer or the app.</li>
-<li>If Windows says &ldquo;Windows protected your PC&rdquo;, click <b>More info</b>, then <b>Run anyway</b>.</li></ol></details>
-          <div class="tf-dl-buttons">
+          <div class="tf-dl-buttons" id="download">
+            <a class="vasu-download-btn vasu-download-btn-sm" href="download.html">Download free</a>
             <a class="tf-dl-btn-secondary" href="#books">Explore the Thinking Books</a>
           </div>
           <p class="tf-quiet-note">Early release · Mac &amp; Windows · No extra AI subscription.</p>
@@ -557,23 +540,6 @@ void main() {
 document.querySelectorAll('.tf-shots [role="tab"]').forEach(function(t,_,all){t.addEventListener('click',function(){
   all.forEach(function(x){x.setAttribute('aria-selected',String(x===t));document.getElementById(x.getAttribute('aria-controls')).hidden=x!==t;});
 });});
-</script>
-<script>
-(function(){
-  var sb=null;fetch("supabase.json").then(function(r){return r.json();}).then(function(c){if(c&&c.url&&c.anon_key)sb=c;}).catch(function(){});
-  function counted(g,k){if(!sb)return;try{fetch(sb.url.replace(/\/$/,"")+"/rest/v1/downloads",{method:"POST",keepalive:true,headers:Object.assign({apikey:sb.anon_key,"content-type":"application/json",prefer:"return=minimal"},sb.anon_key.indexOf("eyJ")===0?{authorization:"Bearer "+sb.anon_key}:{}),body:JSON.stringify({variant:g,platform:k})}).catch(function(){});}catch(e){}}
-  var ICON='<svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg>';var label={"macos-arm64":"Mac (Apple chip)","macos-x64":"Mac (Intel chip)","windows-x64":"Windows"};
-  fetch("downloads.json").then(function(r){return r.json();}).then(function(d){
-    document.querySelectorAll("[data-group]").forEach(function(box){
-      var g=d[box.getAttribute("data-group")]||{};
-      Object.keys(label).forEach(function(k){
-        var e=g[k]||{};var a=document.createElement("a");a.className="vasu-download-btn vasu-download-btn-sm";a.innerHTML=ICON;a.appendChild(document.createTextNode(label[k]+(e.size?" ("+e.size+")":"")));
-        if(e.url){a.href=e.url;a.addEventListener("click",function(){counted(box.getAttribute("data-group"),k);});}else{a.setAttribute("aria-disabled","true");a.href="#";a.innerHTML=ICON;a.appendChild(document.createTextNode(label[k]+": coming soon"));}
-        box.appendChild(a);
-      });
-    });
-  }).catch(function(){});
-})();
 </script>
 </body>
 </html>
